@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Opinião</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 0 30px rgba(0,255,255,0.2);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: rgba(0,255,255,0.2);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Agradecemos a sua opinião</h2>
+
+<form action="https://formsubmit.co/ana.catarina.lopes2008@gmail.com" method="POST">
+
+<!-- evita captcha do FormSubmit -->
+<input type="hidden" name="_captcha" value="true">
+
+<h3>Reclamações</h3>
+
+Máquinas
+<input type="text" name="reclamacoes_maquinas">
+
+Serviços
+<input type="text" name="reclamacoes_servicos">
+
+Funcionários
+<input type="text" name="reclamacoes_funcionarios">
+
+<h3>Satisfação</h3>
+
+<table>
+<tr>
+<th></th>
+<th>Muito Bom</th>
+<th>Bom</th>
+<th>Fraco</th>
+<th>Muito Fraco</th>
+</tr>
+
+<tr>
+<td>Máquinas</td>
+<td><input type="radio" name="maq" value="Muito Bom"></td>
+<td><input type="radio" name="maq" value="Bom"></td>
+<td><input type="radio" name="maq" value="Fraco"></td>
+<td><input type="radio" name="maq" value="Muito Fraco"></td>
+</tr>
+
+<tr>
+<td>Serviços</td>
+<td><input type="radio" name="serv" value="Muito Bom"></td>
+<td><input type="radio" name="serv" value="Bom"></td>
+<td><input type="radio" name="serv" value="Fraco"></td>
+<td><input type="radio" name="serv" value="Muito Fraco"></td>
+</tr>
+
+<tr>
+<td>Funcionários</td>
+<td><input type="radio" name="func" value="Muito Bom"></td>
+<td><input type="radio" name="func" value="Bom"></td>
+<td><input type="radio" name="func" value="Fraco"></td>
+<td><input type="radio" name="func" value="Muito Fraco"></td>
+</tr>
+</table>
+
+<textarea name="sugestoes" placeholder="Sugestões"></textarea>
+
+<h3>Dados pessoais</h3>
+
+Nome
+<input type="text" name="nome" required>
+
+Serviço
+<input type="text" name="servico">
+
+Localidade
+<input type="text" name="localidade">
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
